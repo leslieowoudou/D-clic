@@ -1,0 +1,30 @@
+[
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com/",
+    "accessNote": "Recommandé pour générer les images. Gratuit pour démarrer (limites de messages et d'images). Formules payantes, à titre indicatif : Go ≈ 8 $/mois, Plus ≈ 20 $/mois, Pro dès ≈ 100 $/mois.",
+    "verifiedAt": null
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "url": "https://gemini.google.com/",
+    "accessNote": "Veo crée des vidéos depuis Gemini. Selon les périodes et les pays : quelques essais gratuits (par exemple jusqu'à 2 vidéos), offres étudiantes, formules d'entrée autour de 5 €/mois, Google AI Pro ≈ 20 $/mois.",
+    "verifiedAt": null
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "url": "https://claude.ai/new",
+    "verifiedAt": null,
+    "accessNote": "Facultatif, réservé aux adultes (18 ans et plus). Gratuit (messages limités), Pro ≈ 20 $/mois, Max dès ≈ 100 $/mois."
+  },
+  {
+    "id": "capcut",
+    "name": "CapCut",
+    "url": "https://www.capcut.com/",
+    "accessNote": "Le gratuit suffit pour monter et exporter. La formule Pro (prix variables selon les pays) débloque des effets et modèles supplémentaires.",
+    "verifiedAt": null
+  }
+]
